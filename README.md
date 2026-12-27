@@ -24,6 +24,14 @@ React + Spring Boot + MongoDB movie app.
 
 4. Open http://localhost:5173 and create an account.
 
+## Run everything with Docker
+    docker compose --profile app up -d --build
+Then open http://localhost:5173.
+
+## CI/CD
+`.github/workflows/ci-cd.yml` builds and tests the backend and frontend, then runs the whole app in a browser.
+On `main`, it also publishes Docker images to GitHub Container Registry.
+
 ## Settings (all optional)
 | Variable | Meaning |
 |---|---|
