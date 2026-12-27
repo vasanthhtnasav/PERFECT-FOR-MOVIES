@@ -1,0 +1,232 @@
+[
+  {
+    "imdbId": "tt1375666",
+    "title": "Inception",
+    "releaseDate": "2010",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "overview": "A thief who steals secrets from dreams is asked to plant an idea instead."
+  },
+  {
+    "imdbId": "tt0468569",
+    "title": "The Dark Knight",
+    "releaseDate": "2008",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "overview": "Batman faces the Joker, who wants to pull Gotham into chaos."
+  },
+  {
+    "imdbId": "tt0816692",
+    "title": "Interstellar",
+    "releaseDate": "2014",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "overview": "Explorers travel through a wormhole to find humanity a new home."
+  },
+  {
+    "imdbId": "tt0111161",
+    "title": "The Shawshank Redemption",
+    "releaseDate": "1994",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Two prisoners build a friendship over many years."
+  },
+  {
+    "imdbId": "tt0068646",
+    "title": "The Godfather",
+    "releaseDate": "1972",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "The youngest son of a mafia family is drawn into its business."
+  },
+  {
+    "imdbId": "tt0110912",
+    "title": "Pulp Fiction",
+    "releaseDate": "1994",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "Linked stories of criminals in Los Angeles."
+  },
+  {
+    "imdbId": "tt0109830",
+    "title": "Forrest Gump",
+    "releaseDate": "1994",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "A kind man walks through decades of American history."
+  },
+  {
+    "imdbId": "tt0133093",
+    "title": "The Matrix",
+    "releaseDate": "1999",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "overview": "A programmer learns that his world is a simulation."
+  },
+  {
+    "imdbId": "tt6751668",
+    "title": "Parasite",
+    "releaseDate": "2019",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "A poor family works its way into a rich household."
+  },
+  {
+    "imdbId": "tt1187043",
+    "title": "3 Idiots",
+    "releaseDate": "2009",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "College friends question the pressure to succeed."
+  },
+  {
+    "imdbId": "tt5074352",
+    "title": "Dangal",
+    "releaseDate": "2016",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "overview": "A father trains his daughters to become champion wrestlers."
+  },
+  {
+    "imdbId": "tt8178634",
+    "title": "RRR",
+    "releaseDate": "2022",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "Two revolutionaries fight British rule in 1920s India."
+  },
+  {
+    "imdbId": "tt2631186",
+    "title": "Baahubali: The Beginning",
+    "releaseDate": "2015",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "A young man discovers his royal past."
+  },
+  {
+    "imdbId": "tt0245429",
+    "title": "Spirited Away",
+    "releaseDate": "2001",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "overview": "A girl must free her parents in a world of spirits."
+  },
+  {
+    "imdbId": "tt0172495",
+    "title": "Gladiator",
+    "releaseDate": "2000",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "A betrayed Roman general fights as a gladiator."
+  },
+  {
+    "imdbId": "tt1392190",
+    "title": "Mad Max: Fury Road",
+    "releaseDate": "2015",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Action"
+    ],
+    "overview": "A chase across a desert wasteland."
+  },
+  {
+    "imdbId": "tt2278388",
+    "title": "The Grand Budapest Hotel",
+    "releaseDate": "2014",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Comedy"
+    ],
+    "overview": "A hotel concierge and his lobby boy get caught in a theft."
+  },
+  {
+    "imdbId": "tt0829482",
+    "title": "Superbad",
+    "releaseDate": "2007",
+    "trailerLink": "",
+    "poster": "",
+    "backdrops": [],
+    "genres": [
+      "Comedy"
+    ],
+    "overview": "Two school friends try to get to one last big party."
+  }
+]
